@@ -1,0 +1,7 @@
+# The agent, simulator and benchmark use only the Python standard library.
+# These pins are for the test runner (pytest and its full transitive set).
+pytest==9.1.1
+iniconfig==2.3.0
+packaging==26.3
+pluggy==1.6.0
+Pygments==2.21.0
